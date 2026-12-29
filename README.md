@@ -131,3 +131,32 @@ GitHub: https://github.com/DhanushJ04
 ## Repository
 
 https://github.com/DhanushJ04/paisabazaar-credit-score-classification
+
+## Running the Streamlit Application
+
+### 1. Clone the repository
+
+git clone https://github.com/DhanushJ04/paisabazaar-credit-score-classification.git
+
+### 2. Navigate to the project folder
+
+cd paisabazaar-credit-score-classification
+
+### 3. Install dependencies
+
+python -m pip install -r requirements.txt
+
+### 4. Run the application
+
+python -m streamlit run app.py
+
+### 5. Open the application
+
+Open http://localhost:8501 in your browser.
+
+## Application Features
+
+- Customer financial information input form
+- Automated feature engineering
+- Machine learning-based credit score prediction
+- Three prediction categories: Good, Standard and Poor
